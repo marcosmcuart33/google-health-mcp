@@ -22,10 +22,12 @@
   },
   "kv_namespaces": [
     {
-      "binding": "OAUTH_KV"
+      "binding": "OAUTH_KV",
+      "id": "5eba801c222b444d83f198e0be32a8e0"
     },
     {
-      "binding": "HEALTH_CACHE"
+      "binding": "HEALTH_CACHE",
+      "id": "4bb4405e8c8c4c44a42fd807943c19bd"
     }
   ],
   "vars": {
